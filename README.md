@@ -26,7 +26,7 @@ This json file provides information about annotations,plugins, required fields a
   * gnomad.genomes.v4.1.sites.all.trimmed_normalised_decomposed_PASS.no_chr.vcf.bgz
   * 220721_TSO500_hotspot_inclusion_list_GRCh38.vcf.gz
   * GENIE_v20_GRCh38_counts_v1.0.0.vcf.gz
-  * svig_canonical_grch38_20261118_1411.vcf.gz
+  * svig_canonical_grch38_20261118.vcf.gz
   * MSH6_20261118.bed.gz
 * Plugin annotations:
   * SpliceAI
