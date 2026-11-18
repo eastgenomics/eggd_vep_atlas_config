@@ -28,6 +28,7 @@ This json file provides information about annotations,plugins, required fields a
   * GENIE_v20_GRCh38_counts_v1.0.0.vcf.gz
   * svig_canonical_grch38_20261118.vcf.gz
   * MSH6_20261118.bed.gz
+  * CGP38_POPAF_chr1-22X_261104.vcf.gz
 * Plugin annotations:
   * SpliceAI
     * spliceai_scores.masked.snv.hg38.vcf.gz
