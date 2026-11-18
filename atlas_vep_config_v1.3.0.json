@@ -93,8 +93,8 @@
         "required_fields": "SVIG_SVIG,SVIG_SVIG_HGVSC",
         "resource_files": [
           {
-          "file_id":"file-PENDING_SVIG_VCF",
-          "index_id":"file-PENDING_SVIG_TBI"
+          "file_id":"file-JFyvx6043P6Qb2QXJ5Pxf28K",
+          "index_id":"file-JFyvx7843P6gF19j3kbzpYBf"
           }
         ]
       },
@@ -106,8 +106,8 @@
         "required_fields": "MSH6",
         "resource_files": [
           {
-          "file_id":"file-PENDING_MSH6_BED",
-          "index_id":"file-PENDING_MSH6_TBI"
+          "file_id":"file-JFyvx8843P6fxzzBbGq9JFKX",
+          "index_id":"file-JFyvx9Q43P6gF19j3kbzpYBj"
           }
         ]
       }
