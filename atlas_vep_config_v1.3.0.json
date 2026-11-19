@@ -116,12 +116,12 @@
         "type": "vcf",
         "annotation_type": "exact",
         "force_coordinates": "0",
-        "vcf_fields": "AF,AC,AN,AC_Het,AC_Hom",
-        "required_fields": "CGP_POPAF_AF,CGP_POPAF_AC,CGP_POPAF_AN,CGP_POPAF_AC_Het,CGP_POPAF_AC_Hom",
+        "vcf_fields": "AF,AC,AN",
+        "required_fields": "CGP_POPAF_AF,CGP_POPAF_AC,CGP_POPAF_AN",
         "resource_files": [
           {
-          "file_id":"file-JFbfBK045314gpk066qxbFpf",
-          "index_id":"file-JFbfBK04531Byjv2B6qKfY95"
+          "file_id":"file-JFzJ2bQ41pfz566Qq2J7Z8Q1",
+          "index_id":"file-JFzJ2bj41pfYkkYg9G8k7QQx"
           }
         ]
       }
