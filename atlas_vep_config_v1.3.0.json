@@ -99,15 +99,15 @@
         ]
       },
       {
-        "name": "MSH6",
+        "name": "retained_region",
         "type": "bed",
         "annotation_type": "overlap",
         "force_coordinates": "0",
-        "required_fields": "MSH6",
+        "required_fields": "retained_region",
         "resource_files": [
           {
-          "file_id":"file-JFyvx8843P6fxzzBbGq9JFKX",
-          "index_id":"file-JFyvx9Q43P6gF19j3kbzpYBj"
+          "file_id":"file-JG7P4Qj4K17pkg0yZ6xz0P5x",
+          "index_id":"file-JG7P4V04K17vy4yZX9kQvp3V"
           }
         ]
       },
