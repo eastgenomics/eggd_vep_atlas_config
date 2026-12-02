@@ -2,7 +2,7 @@
     "config_information":{
         "genome_build": "GRCh38",
         "assay":"Atlas",
-        "config_version": "1.2.0"
+        "config_version": "1.3.0"
     },
     "vep_resources":{
         "vep_docker":"file-J5gjB684qY59yqYf1BzjbZg6",
@@ -81,6 +81,60 @@
           {
           "file_id":"file-JB70G6840Q09jkFBxQvPy3g5",
           "index_id":"file-JB70G7j40Q0Bf09Y390fg8JK"
+          }
+        ]
+      },
+      {
+        "name": "SVIG",
+        "type": "vcf",
+        "annotation_type": "exact",
+        "force_coordinates": "0",
+        "vcf_fields": "SVIG,SVIG_HGVSC",
+        "required_fields": "SVIG_SVIG,SVIG_SVIG_HGVSC",
+        "resource_files": [
+          {
+          "file_id":"file-JFyvx6043P6Qb2QXJ5Pxf28K",
+          "index_id":"file-JFyvx7843P6gF19j3kbzpYBf"
+          }
+        ]
+      },
+      {
+        "name": "retained_region",
+        "type": "bed",
+        "annotation_type": "overlap",
+        "force_coordinates": "0",
+        "required_fields": "retained_region",
+        "resource_files": [
+          {
+          "file_id":"file-JG7P4Qj4K17pkg0yZ6xz0P5x",
+          "index_id":"file-JG7P4V04K17vy4yZX9kQvp3V"
+          }
+        ]
+      },
+      {
+        "name": "CGP_POPAF",
+        "type": "vcf",
+        "annotation_type": "exact",
+        "force_coordinates": "0",
+        "vcf_fields": "AF,AC,AN",
+        "required_fields": "CGP_POPAF_AF,CGP_POPAF_AC,CGP_POPAF_AN",
+        "resource_files": [
+          {
+          "file_id":"file-JFzJ2bQ41pfz566Qq2J7Z8Q1",
+          "index_id":"file-JFzJ2bj41pfYkkYg9G8k7QQx"
+          }
+        ]
+      },
+      {
+        "name": "CGP_5BP",
+        "type": "bed",
+        "annotation_type": "overlap",
+        "force_coordinates": "0",
+        "required_fields": "CGP_5BP",
+        "resource_files": [
+          {
+          "file_id":"file-JG5KGy04KZy2f18x6bjpk6f4",
+          "index_id":"file-JG5KGy04KZyPbv1933q2gQj2"
           }
         ]
       }
