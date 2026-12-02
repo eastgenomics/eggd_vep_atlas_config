@@ -124,6 +124,19 @@
           "index_id":"file-JFzJ2bj41pfYkkYg9G8k7QQx"
           }
         ]
+      },
+      {
+        "name": "CGP_5BP",
+        "type": "bed",
+        "annotation_type": "overlap",
+        "force_coordinates": "0",
+        "required_fields": "CGP_5BP",
+        "resource_files": [
+          {
+          "file_id":"file-JG5KGy04KZy2f18x6bjpk6f4",
+          "index_id":"file-JG5KGy04KZyPbv1933q2gQj2"
+          }
+        ]
       }
     ],
     "plugins": [
